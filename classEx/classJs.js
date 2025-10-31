@@ -1,4 +1,4 @@
-document.getElementById("changeP").innerHTML="1";
+document.getElementById("changeP").innerHTML="0";
 document.getElementById("addButton").innerHTML="add value";
 
 // I am selecting the button and adding an event listener for a mouse click that will
@@ -11,13 +11,11 @@ document.getElementById("addButton").addEventListener("click",function(){
     document.getElementById("changeP").innerHTML=origin;
 });
 
-
 document.getElementById("MultiplicationButton").addEventListener("click",function(){
     let origin=document.getElementById("changeP").innerHTML;
-    let arr=[];
-    for(let a=0;a<10;a++){
-        arr.push(parseInt(origin)*(a+1));
+    let result;
+    for(let a=1;a<=10;a++){
+        result=origin*a;
+        document.getElementById("td"+a).innerHTML=result;
     }
-
-    document.getElementById("table").innerHTML=arr.join(", ");
 });

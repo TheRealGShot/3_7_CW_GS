@@ -19,3 +19,17 @@ document.getElementById("MultiplicationButton").addEventListener("click",functio
         document.getElementById("td"+a).innerHTML=result;
     }
 });
+
+let array=[]:
+let origin=document.getElementById("changeP").innerHTML;
+for(let x=1; x<=10; x++){
+    let num = origin*x;
+    array.push(num);
+}
+//if I want to retrieve the array I will start at index 0 and go up till index 9.
+//Challange is how to put it in the tagName
+
+//getElementById TagName will return an array of elements
+for (let index=1; index<20; index+=2){
+    document.getElementsByTagName("td")[index+2].innerHTML=array[index];
+}
